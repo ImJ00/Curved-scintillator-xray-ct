@@ -1,0 +1,11 @@
+numpy
+version: 1.26.4
+
+opencv-python
+version: 4.9.0
+
+matplotlib
+version: 3.9.4
+
+astra-toolbox
+version: 2.4.0
